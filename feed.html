@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feed | Mini Social App</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex justify-center items-start py-10">
+
+<div id="feedContainer" class="w-full max-w-2xl">
+
+  <!-- Header -->
+  <header class="bg-blue-600 text-white p-4 flex flex-col sm:flex-row items-center justify-between gap-3 rounded-t-2xl">
+    <h2 class="text-xl font-bold">Welcome, <span id="userName"></span></h2>
+    <button id="logoutBtn" class="bg-red-500 p-2 rounded-lg hover:bg-red-600 transition text-white">Logout</button>
+  </header>
+
+  <!-- Post Section -->
+  <div class="post-create bg-white mt-5 p-5 rounded-2xl shadow-md">
+    <textarea id="postText" placeholder="What's on your mind?" class="w-full p-3 mb-3 border rounded-lg"></textarea>
+    <div class="flex gap-2 mb-3">
+      <input type="text" id="postImage" placeholder="Image URL (optional)" class="flex-1 p-3 border rounded-lg">
+      <button id="postBtn" class="bg-blue-600 text-white p-3 rounded-lg hover:bg-blue-700 transition">Post</button>
+    </div>
+
+    <div class="flex flex-col sm:flex-row gap-2 mb-4 items-center">
+      <input id="searchPost" placeholder="Search posts..." class="flex-1 p-2 border rounded-lg focus:ring-2 focus:ring-blue-400">
+      <select id="sortSelect" class="p-2 border rounded-lg focus:ring-2 focus:ring-blue-400">
+        <option value="latest">Latest First</option>
+        <option value="oldest">Oldest First</option>
+        <option value="mostLiked">Most Liked</option>
+      </select>
+    </div>
+
+    <!-- Posts List -->
+    <div id="feed" class="feed flex flex-col gap-4"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

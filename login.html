@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Mini Social App</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+  <div class="bg-white p-8 rounded-2xl shadow-lg w-full max-w-md">
+    <h2 class="text-3xl font-bold mb-6 text-center text-gray-800">Login</h2>
+    
+    <input id="loginEmail" class="w-full p-3 mb-3 border rounded-lg focus:ring-2 focus:ring-blue-400" placeholder="Email">
+    <input id="loginPass" type="password" class="w-full p-3 mb-3 border rounded-lg focus:ring-2 focus:ring-blue-400" placeholder="Password">
+
+    <button id="loginBtn" class="w-full bg-green-600 text-white p-3 rounded-lg hover:bg-green-700 transition">Login</button>
+
+    <p class="text-center mt-4 text-gray-700">
+      Don't have an account?
+      <span class="text-blue-600 cursor-pointer" onclick="window.location.href='signup.html'">Signup</span>
+    </p>
+  </div>
+
+  <script src="jazz.js"></script>
+</body>
+</html>
